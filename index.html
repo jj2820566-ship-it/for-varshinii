@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Varshini ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to bottom right, #1a001a, #330033);
+    font-family: 'Segoe UI', sans-serif;
+    color: white;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+.container {
+    padding: 40px 20px;
+}
+
+h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+.name {
+    font-size: 3.5em;
+    font-weight: bold;
+    background: linear-gradient(45deg, #ff4da6, #ff99cc, #ff4da6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px #ff4da6; }
+    to { text-shadow: 0 0 25px #ff99cc; }
+}
+
+.message {
+    max-width: 750px;
+    margin: 30px auto;
+    font-size: 1.15em;
+    line-height: 1.8;
+}
+
+h2 {
+    margin-top: 40px;
+}
+
+button {
+    padding: 12px 25px;
+    font-size: 18px;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+    margin: 10px;
+    transition: 0.3s;
+}
+
+.yes-btn {
+    background: #ff4da6;
+    color: white;
+    box-shadow: 0 0 15px #ff4da6;
+}
+
+.yes-btn:hover {
+    background: #ff1a8c;
+    transform: scale(1.1);
+}
+
+.no-btn {
+    background: #444;
+    color: white;
+}
+
+.footer {
+    margin-top: 50px;
+    font-size: 0.9em;
+    opacity: 0.7;
+}
+
+.music-control {
+    position: fixed;
+    bottom: 15px;
+    right: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Background Music -->
+<audio id="bgMusic" autoplay loop>
+    <source src="https://cdn.pixabay.com/download/audio/2022/10/25/audio_946b0c1e0f.mp3?filename=romantic-ambient-11286.mp3" type="audio/mpeg">
+</audio>
+
+<div class="container">
+    <h1>I'm Truly Sorry</h1>
+    <div class="name">Varshini</div>
+
+    <div class="message">
+        There is no excuse for what I did.  
+        I broke your trust, and I take full responsibility for that.  
+        <br><br>
+        You loved me more and more, even when I didn’t deserve it.  
+        And instead of protecting your heart, I betrayed it.  
+        <br><br>
+        I am ashamed — not because I got caught,  
+        but because I hurt the one person who gave me unconditional love.  
+        <br><br>
+        Varshini, your love is rare. Your heart is pure.  
+        And I was foolish enough to risk losing something so precious.  
+        <br><br>
+        I am not asking you to forget the pain.  
+        I am asking for one last chance to rebuild your trust —  
+        slowly, honestly, and patiently.  
+        <br><br>
+        If there is even a small place left in your heart for me,  
+        please allow me to prove with my actions that I can be better.  
+        <br><br>
+        I love you. And this time, I want my actions to show it.
+    </div>
+
+    <h2>Varshini… will you give me one last chance? 💔</h2>
+
+    <button class="yes-btn" onclick="sayYes()">Yes ❤️</button>
+    <button class="no-btn" onclick="sayNo()">No 💔</button>
+
+    <div id="response" style="margin-top:20px; font-size:1.3em;"></div>
+
+    <div class="footer">
+        Made with regret, love, and hope ❤️
+    </div>
+</div>
+
+<div class="music-control">
+    <button onclick="toggleMusic()">Pause Music 🎵</button>
+</div>
+
+<script>
+var music = document.getElementById("bgMusic");
+music.volume = 0.4;
+
+function toggleMusic() {
+    if (music.paused) {
+        music.play();
+        event.target.innerText = "Pause Music 🎵";
+    } else {
+        music.pause();
+        event.target.innerText = "Play Music 🎵";
+    }
+}
+
+function sayYes() {
+    document.getElementById("response").innerHTML =
+    "Thank you Varshini ❤️ I promise to rebuild your trust and protect your heart forever.";
+}
+
+function sayNo() {
+    document.getElementById("response").innerHTML =
+    "I understand… 💔 I know I caused this pain. I respect your decision, and I will always be sorry for hurting you. You deserve peace and true love.";
+}
+</script>
+
+</body>
+</html>
